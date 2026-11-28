@@ -14,7 +14,8 @@ class Candle
     int _brightness;
     int _flickerShift;
 
-    unsigned long _nextFlicker;
+    unsigned long _lastFlicker;
+    unsigned long _flickerDelay;
 };
 
 
